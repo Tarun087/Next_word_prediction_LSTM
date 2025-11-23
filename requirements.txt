@@ -1,0 +1,8 @@
+tensorflow
+nltk
+numpy
+pandas
+pdfplumber
+
+
+
